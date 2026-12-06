@@ -86,7 +86,7 @@ Raccourci Alt+Shift+D ────┘        │ 1. injecte content/inspector.js
 | 5 | Guide typographique de la page | ✅ 21/11/2026 |
 | 6 | Contraste texte / fond (WCAG, RGAA) | ✅ 21/11/2026 |
 | — | GIF de démo et README | ✅ 21/11/2026 |
-| 7 | Passage à WXT, TypeScript et Firefox | ⏳ À venir |
+| 7 | Passage à WXT, TypeScript et Firefox | ✅ 06/12/2026 |
 | 8 | Publication sur le Chrome Web Store | ⏳ À venir |
 
 ### Étape 1 : la base de l'extension
